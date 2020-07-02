@@ -18,7 +18,7 @@ To run on windows:
 * This sample infile only specifies 100 photons to be launched so should execute quickly
 * Progress of the simulation should be seen on the screen (percentage complete)
 
-![MCCL Execution](/VirtualPhotonics/VTS/wiki/images/Getting-Started-MCCL_MCCLexecution.PNG)
+![MCCL Execution](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Getting-Started-MCCL_MCCLexecution.PNG)
 
 ### Viewing the results using MATLAB
 For linux, Mac and Windows:
@@ -28,3 +28,4 @@ For linux, Mac and Windows:
 * Execute this script by typing "load_results_script" at the MATLAB prompt
 * Plots of the all detector results specified in the infile will come to the screen
 
+![Load Results Script](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Getting-Started-MCCL_editingloadresultsscript.PNG)
