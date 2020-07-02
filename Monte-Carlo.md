@@ -1,6 +1,4 @@
-## If no source modifications are planned, download the Monte Carlo CommandLine (MCCL) for your particular OS:
-
-## If you would like to make source modifications
+## To make source modifications
  
 ### Prerequisites
 * An installation of git.  To install on Ubuntu 18.04, bring up a terminal window and type:
