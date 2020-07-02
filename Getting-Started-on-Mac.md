@@ -29,14 +29,14 @@ exit
 ```
 To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
-cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug
+cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/netcoreapp2.1
 ```
 To generate sample infiles for MCCL
 ```
-./mc geninfiles
+dotnet mc.dll geninfiles
 ```
 To run MCCL with sample infile
 ```
-./mc infile=infile_one_layer_all_detectors.txt
+dotnet mc.dll infile=infile_one_layer_all_detectors.txt
 
 ```
