@@ -1,8 +1,8 @@
-### If no source modifications are planned, download the Monte Carlo CommandLine (MCCL) for your particular OS:
+## If no source modifications are planned, download the Monte Carlo CommandLine (MCCL) for your particular OS:
 
-### If you would like to make source modifications
+## If you would like to make source modifications
  
-## Prerequisites
+### Prerequisites
 * An installation of git.  To install on Ubuntu 18.04, bring up a terminal window and type:
 ```
 sudo apt-get update
@@ -46,6 +46,7 @@ This will create a directory "vts" in your current directory.
 cd vts
 pwsh
 ./BuildTestRelease.ps1
+exit
 ```
 To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
