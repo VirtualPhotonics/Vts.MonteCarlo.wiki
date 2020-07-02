@@ -1,6 +1,6 @@
 ### Getting Started
 * With a Release
-* * [Available MCCL releases](/VirtualPhotonics/Vts.MonteCarlo/wiki/Releases)
+* * [MCCL releases](/VirtualPhotonics/Vts.MonteCarlo/wiki/Releases)
 * * [MCCL Getting Started](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started)
 * * [MCCL Editing infiles](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Editing-infiles)
 * With the Source Code 
