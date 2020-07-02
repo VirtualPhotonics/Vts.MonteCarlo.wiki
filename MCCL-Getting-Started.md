@@ -5,7 +5,8 @@
 * Download latest version for your operating system from [Releases](/VirtualPhotonics/Vts.MonteCarlo/wiki/releases)
 * Once the zip file has been downloaded, extract or unzip contents
 * The downloaded files include:
-    * mc - the MCCL executable
+    * mc.exe - the MCCL executable on windows
+    * mc - the MCCL executble on linux or OSX
     * infile_* - several sample input files
     * *.m, jsonlab folder - MATLAB scripts to enable viewing the results using MATLAB
 ### Running a sample input file
