@@ -29,3 +29,5 @@ For linux, Mac and Windows:
 * Bring up MATLAB and edit the script file load_results_script.m. Set "datanames = { ' one_layer_all_detectors' };" (see figure below) and save changes
 * Execute this script by typing "load_results_script" at the MATLAB prompt
 * Plots of the all detector results specified in the infile will come to the screen
+
+![Load Results Script](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Getting-Started-MCCL_editingloadresultsscript.PNG)
