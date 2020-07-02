@@ -1,4 +1,4 @@
-## To make source modifications
+These instructions describe how to clone copy the source code on linux and build it
  
 ### Prerequisites
 * An installation of git.  To install on Ubuntu 18.04, bring up a terminal window and type:
@@ -12,10 +12,10 @@ git config --global user.email "youremailaddresshere"
 ```
 wget https://packages.microsoft.com/config/ubuntu/18.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 sudo dpkg -i packages-microsoft-prod.deb
-sudo apt-get update; \
-  sudo apt-get install -y apt-transport-https && \
-  sudo apt-get update && \
-  sudo apt-get install -y aspnetcore-runtime-3.1
+sudo apt-get update
+sudo apt-get install -y apt-transport-https 
+sudo apt-get update 
+sudo apt-get install -y dotnet-runtime-3.1
 ```
 * An installation of powershell, on Ubuntu 19.04 the commands are:
 ```
