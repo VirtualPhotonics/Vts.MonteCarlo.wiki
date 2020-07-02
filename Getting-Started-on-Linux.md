@@ -49,7 +49,7 @@ exit
 ```
 To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
-cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug
+cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/netcoreapp2.1/
 ```
 To generate sample infiles for MCCL
 ```
