@@ -31,6 +31,7 @@ sudo add-apt-repository universe
 sudo apt-get install -y powershell
 # Start PowerShell
 pwsh
+```
 
 ## Getting the Source Code
 Clone the source code from GitHub using the command:
