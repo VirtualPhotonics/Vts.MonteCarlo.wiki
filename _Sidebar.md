@@ -1,8 +1,8 @@
 ### MCCL Application
 * Getting Started
-* * [Linux](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started) 
-* * [Mac](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started)
-* * [Windows](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started)
+  * [Linux](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started) 
+  * [Mac](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started)
+  * [Windows](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started)
 * [Available Releases](/VirtualPhotonics/Vts.MonteCarlo/wiki/Releases) 
 * [Editing infiles](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Editing-infiles)
 * [Examples](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Examples)
