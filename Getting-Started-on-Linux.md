@@ -1,6 +1,6 @@
 These instructions describe how to clone the source code on linux and build it
 
-### Prerequisites
+## Prerequisites
 * An installation of git.  To install on Ubuntu 18.04, bring up a terminal window and type:
 ```
 sudo apt-get update
