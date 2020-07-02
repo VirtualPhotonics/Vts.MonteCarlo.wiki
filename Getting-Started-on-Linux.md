@@ -30,7 +30,9 @@ sudo add-apt-repository universe
 # Install PowerShell
 sudo apt-get install -y powershell
 # Start PowerShell
-pwsh## Getting the Source Code
+pwsh
+
+## Getting the Source Code
 Clone the source code from GitHub using the command:
 ```
 git clone https://github.com/VirtualPhotonics/vts.git
