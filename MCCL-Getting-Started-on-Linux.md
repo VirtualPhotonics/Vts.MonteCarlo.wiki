@@ -22,7 +22,7 @@ To run on linux:
 * Output will be in folder named by infile "OutputName"
 * To view plots of results using Matlab, see next section
 
-![MCCL Execution](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Getting-Started-MCCL_MCCLexecution_linux.PNG)
+![MCCL Execution](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Getting-Started-MCCL_MCCLexecution_linux.png)
 
 ### Viewing the results using MATLAB
 For linux, Mac and Windows:
