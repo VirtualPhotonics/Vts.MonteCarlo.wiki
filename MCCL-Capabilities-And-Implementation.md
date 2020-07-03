@@ -21,7 +21,7 @@ The Monte Carlo Command Line (MCCL) application is executed with an input file t
 MATLAB script files are included with the download to read these binary files and plot the results.
 
 ### **Sources:**
-For descriptions of all sources click [here](/VirtualPhotonics/VTS/wiki/documents/2017_07_28_LightSources-V6.pdf).
+For descriptions of all sources click [here](/VirtualPhotonics/Vts.MonteCarlo/wiki/documents/2017_07_28_LightSources-V6.pdf).
 * **DirectionalPointSource (Position pointLocation, Direction direction, int initialTissueRegionIndex)**. This describes a directional point source with a specified orientation e.g. 
 1. normal to tissue surface, starting inside tissue: Position=(0,0,0), Direction=(0,0,1), initialTissueRegionIndex=1.This photon does not go through Fresnel at the tissue surface.
 
