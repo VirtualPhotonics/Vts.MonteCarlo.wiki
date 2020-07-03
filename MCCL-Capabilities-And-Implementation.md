@@ -25,7 +25,7 @@ For descriptions of all sources click [here](/VirtualPhotonics/Vts.MonteCarlo/wi
 * **DirectionalPointSource (Position pointLocation, Direction direction, int initialTissueRegionIndex)**. This describes a directional point source with a specified orientation e.g. 
 1. normal to tissue surface, starting inside tissue: Position=(0,0,0), Direction=(0,0,1), initialTissueRegionIndex=1.This photon does not go through Fresnel at the tissue surface.
 
-![Point Source Tissue](/VirtualPhotonics/VTS/wiki/images/MC-Dir-Point-Source.png)
+![Point Source Tissue](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/MC-Dir-Point-Source.png)
 
 2. If Position=(0,0,0) and initialTissueRegionIndex=0, then the photon goes through Fresnel at the tissue surface. This means that some photons, depending on their direction, will be reflected at the tissue surface.
 ### **Tissues:**
