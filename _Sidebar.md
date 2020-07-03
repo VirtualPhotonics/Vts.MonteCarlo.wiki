@@ -3,7 +3,6 @@
   * [Linux](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started-on-Linux) 
   * [Mac](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started-on-Mac)
   * [Windows](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started-on-Windows)
-* [Available Releases](/VirtualPhotonics/Vts.MonteCarlo/wiki/Releases) 
 * [Editing infiles](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Editing-infiles)
 * [Examples](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Examples)
 * [Capabilities & Implementation](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Capabilities-And-Implementation)
