@@ -24,10 +24,10 @@ This will create a directory "vts" in your current directory.
 ```
 cd vts
 pwsh
-./BuildTestRelease.ps1
+./BuildTestReleaseMCCL.ps1 4.10.0
 exit
 ```
-The BuildTestRelease.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
+The 4.10.0 is any version number you'd like to specify. The BuildTestRelease.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
 
 To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
