@@ -27,6 +27,8 @@ pwsh
 ./BuildTestRelease.ps1
 exit
 ```
+The BuildTestRelease.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
+
 To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
 cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/netcoreapp2.1
