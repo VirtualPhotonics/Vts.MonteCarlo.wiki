@@ -1,4 +1,3 @@
-# Monte Carlo Command Line (MCCL) application
 ## Getting the MCCL application
 ### Download the application from GitHub:
 
