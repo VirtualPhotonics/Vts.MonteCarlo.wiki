@@ -1,5 +1,6 @@
 ### **Monte Carlo Command Line Application**
 
+![MC](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/splash_art.png)
 
 The Monte Carlo Command Line (MCCL) application provides a command-line environment that gives users access to a large variety of sources, tissues and detectors that they can specify within a input infile. The source specifications include point, surface or volume sources placed outside or within the tissue volume. The tissue itself can be homogeneous, multi-layered or have an objects in the shape of ellipsoids or cylinders. Detectors available include surface reflectance/transmittance detectors, internal radiance or fluence detectors and can be defined in terms of cylindrical or Cartesian coordinate systems as a function of space, time, angle, spatial-frequency, temporal-frequency and their combinations. After running the Monte Carlo simulation, MATLAB scripts are available to visualize the results.
 
