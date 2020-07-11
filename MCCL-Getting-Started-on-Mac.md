@@ -12,9 +12,8 @@ The sample input files are named infile_*, where * indicates the source, tissue 
 
 To run on OSX:
 * Requirements: dotnet runtime 2.1 - instructions [here](https://dotnet.microsoft.com/download/dotnet-core/2.1)
-* Make a folder to put the download zip file "mkdir foldername"
-* Download zip file and move to folder "mv MC_vx.x.xBeta.zip foldername"
-* Set current directory to folder "cd foldername" and unzip files "unzip MC_vx.x.xBeta.zip"
+* Unzip or copy downloaded folder into a desired location
+* Change directory "cd foldername"
 * Make the MCCL an executable file "chmod 755 mc"
 * To run sample infile "./mc infile=infile_one_layer_all_detectors.txt"
 * Output to the screen will be similar to that shown in figure above will be displayed
