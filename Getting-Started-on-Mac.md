@@ -3,7 +3,7 @@ These instructions describe how to clone the source code on OSX and build it
 ## Prerequisites
 * To install git in MacOS Catalina, macOS Big Sur, and MacOS Mojave, bring up a terminal window
 ```
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 brew doctor
 brew install git
 ```
