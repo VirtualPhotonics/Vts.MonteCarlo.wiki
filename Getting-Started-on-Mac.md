@@ -1,33 +1,44 @@
 These instructions describe how to clone the source code on OSX and build it
 
 ## Prerequisites
-* An installation of git.  To install on OSX, bring up a terminal window
+* To install git in MacOS Catalina, macOS Big Sur, and MacOS Mojave, bring up a terminal window
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew doctor
 brew install git
 ```
+* To install in MacOS High Sierra, Sierra, El Capitan, and earlier, bring up a terminal window
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew doctor
+brew install git
+```
+
 * An installation of dotnet core 3.1 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet-core/3.1)
 * An installation of powershell, on OSX the commands are:
 ```
 brew cask install powershell
 pwsh
 ```
+More instructions to install powershell can be found [here](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-core-on-macos?view=powershell-6)
+
 ## Getting the source code
 Clone the source code from GitHub using the command:
 ```
 git clone https://github.com/VirtualPhotonics/vts.git
 ```
-This will create a directory "vts" in your current directory.
+This will create a directory named "VTS-master" in "Downloads" folder (Exact location depends on your download settings). 
+
 ## Building the Code    
 * Using powershell:
 ```
-cd vts
+cd Downloads/VTS-master
+ls
 pwsh
-./BuildTestReleaseMCCL.ps1 4.10.0
+./BuildTestReleaseMCCL.ps1 x.xx.x
 exit
 ```
-The 4.10.0 is any version number you'd like to specify. The BuildTestRelease.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
+The x.xx.x is any version number. Use correct version number. The BuildTestRelease.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
 
 To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
