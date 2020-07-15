@@ -124,12 +124,22 @@ __Results Folder Names:__
 
 ### Possible Inputs for linux or Mac 
 
+#### Run the 
+```
+/home/user/MonteCarlo/mc infile=/home/user/MonteCarlo/Simulation/myinfile.txt
+```
+__Input File:__ /home/user/MonteCarlo/Simulation/myinfile.txt with OutputName="results" specified in myinfile.txt<br/>
+__Output Path:__ /home/user/MonteCarlo/<br/>
+__Results Folder Name:__ results
+
+
+
 #### Run the simulation from the Results folder specifying one of the txt input files:
 ```
 /home/user/MonteCarlo/mc infile=/home/user/MonteCarlo/Simulation/myinfile.txt
 ```
 __Input File:__ /home/user/MonteCarlo/Simulation/myinfile.txt with OutputName="results" specified in myinfile.txt<br/>
-__Output Path:__ /home/user/MonteCarlo/Results<br/>
+__Output Path:__ /home/user/MonteCarlo/<br/>
 __Results Folder Name:__ results
 
 
