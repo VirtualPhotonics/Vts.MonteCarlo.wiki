@@ -124,17 +124,16 @@ __Results Folder Names:__
 
 ### Possible Inputs for linux or Mac 
 
-#### Run the 
+#### Run the simulation from the directory (e.g. /home/user/MonteCarlo/) where the zip file was unzipped:
 ```
-/home/user/MonteCarlo/mc infile=/home/user/MonteCarlo/Simulation/myinfile.txt
+./mc infile=myinfile.txt
 ```
-__Input File:__ /home/user/MonteCarlo/Simulation/myinfile.txt with OutputName="results" specified in myinfile.txt<br/>
+__Input File:__ /home/user/MonteCarlo/myinfile.txt with OutputName="results" specified in myinfile.txt<br/>
 __Output Path:__ /home/user/MonteCarlo/<br/>
 __Results Folder Name:__ results
 
 
-
-#### Run the simulation from the Results folder specifying one of the txt input files:
+#### Run the simulation from some other directory:
 ```
 /home/user/MonteCarlo/mc infile=/home/user/MonteCarlo/Simulation/myinfile.txt
 ```
