@@ -124,6 +124,9 @@ __Results Folder Names:__
 
 ### Possible Inputs for linux or Mac 
 
+All of the above commands described for Windows will also work on linux or Mac by replacing
+C:\MonteCarlo\Simulation with /home/user/MonteCarlo/Simulation. 
+
 #### Run the simulation from the directory (e.g. /home/user/MonteCarlo/) where the zip file was unzipped:
 ```
 ./mc infile=myinfile.txt
