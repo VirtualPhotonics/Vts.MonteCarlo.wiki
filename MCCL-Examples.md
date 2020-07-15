@@ -47,7 +47,7 @@ In Simulation place any input files, myinfile.txt.
    * Simulation (folder)
    * Results (folder)
 
-### Possible Inputs for Windows (examples for linux or Mac given below)
+### Possible Inputs for Windows (examples for Linux or Mac given below)
 
 #### Run the simulation from the Results folder specifying one of the txt input files:
 ```
@@ -122,7 +122,7 @@ __Results Folder Names:__
 * myResults_mua1_0.03_g1_0.90_mus1_5.00
 * myResults_mua1_0.03_g1_0.90_mus1_6.00
 
-### Possible Inputs for linux or Mac 
+### Possible Inputs for Linux or Mac 
 
 All of the above commands described for Windows will also work on linux or Mac by replacing
 C:\MonteCarlo\Simulation with /home/user/MonteCarlo/Simulation. 
