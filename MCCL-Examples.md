@@ -47,9 +47,7 @@ In Simulation place any input files, myinfile.txt.
    * Simulation (folder)
    * Results (folder)
 
-### Possible Inputs
-The following examples were written for use on Windows.  The same commands can be used on linux or Mac by substituting
-/home/user/MonteCarlo/Application/mc instead of C:\MonteCarlo\Application\mc.  Similar substitutions can be made for the infile and outpath specifications
+### Possible Inputs for Windows (examples for linux or Mac given below)
 
 #### Run the simulation from the Results folder specifying one of the txt input files:
 ```
@@ -123,3 +121,15 @@ __Results Folder Names:__
 * myResults_mua1_0.03_g1_0.80_mus1_6.00
 * myResults_mua1_0.03_g1_0.90_mus1_5.00
 * myResults_mua1_0.03_g1_0.90_mus1_6.00
+
+### Possible Inputs for linux or Mac 
+
+#### Run the simulation from the Results folder specifying one of the txt input files:
+```
+/home/user/MonteCarlo/mc infile=/home/user/MonteCarlo/Simulation/myinfile.txt
+```
+__Input File:__ /home/user/MonteCarlo/Simulation/myinfile.txt with OutputName="results" specified in myinfile.txt<br/>
+__Output Path:__ /home/user/MonteCarlo/Results<br/>
+__Results Folder Name:__ results
+
+
