@@ -10,7 +10,7 @@
 * [Post Processor](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Post-Processor)
 * [References](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-References)
 * [FAQ](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-FAQ)
-* [Latest Download](/VirtualPhotonics/Vts.MonteCarlo/wiki/Download)
+* [Latest Downloads](/VirtualPhotonics/Vts.MonteCarlo/wiki/Downloads)
 * [Releases](/VirtualPhotonics/Vts.MonteCarlo/releases/)
 
 ### MCCL Source Code
