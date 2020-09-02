@@ -1,7 +1,7 @@
 ## Getting the MCCL application
 ### Download the application from GitHub:
 
-* Download latest version for your operating system from [Releases](VirtualPhotonics/Vts.MonteCarlo/releases/)
+* Download latest version for your operating system from [Releases](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/)
 * Once the zip file has been downloaded, extract or unzip contents
 * The downloaded files include:
     * mc - the MCCL executble
