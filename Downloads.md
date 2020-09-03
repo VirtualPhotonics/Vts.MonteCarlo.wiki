@@ -1,11 +1,11 @@
 ## Monte Carlo Command Line (MCCL) Application Version 5.0
 
 
-**Download for Linux:** [MC_v5.0.0_Linux_x64.zip](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/download/Version_2./MC_v5.0.0_Linux_x64.zip)
+**Download for Linux:** [MC_v5.0.0_Linux_x64.zip](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/download/Version_5.0/MC_v5.0.0_Linux_x64.zip)
 
-**Download for Windows:** [MC_v5.0.0_Win_x64.zip](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/download/Version_2./MC_v5.0.0_Win_x64.zip)
+**Download for Windows:** [MC_v5.0.0_Win_x64.zip](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/download/Version_5.0/MC_v5.0.0_Win_x64.zip)
 
-**Download for Mac:** [MC_v5.0.0_Mac_x64.zip](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/download/Version_2./MC_v5.0.0_Mac_x64.zip)
+**Download for Mac:** [MC_v5.0.0_Mac_x64.zip](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/download/Version_5.0/MC_v5.0.0_Mac_x64.zip)
 
 ### Release Notes
 * First .NET Core release.  Now 3 executables generated for Linux, Windows and Mac operating systems.
