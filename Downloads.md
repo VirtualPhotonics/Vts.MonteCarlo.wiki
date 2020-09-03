@@ -10,7 +10,6 @@
 ### Release Notes
 * First .NET Core release.  Now 3 executables generated for Linux, Windows and Mac operating systems.
 * Converted .NET Framework projects (Monte Carlo Command Line and Monte Carlo Post-Processor) to .NET Core.
-* Created PowerShell script BuildTestReleaseMCCL.ps1 that is called by BuildTestRelease.ps1.
 * Updated all the NuGet packages.
 * Added new ROfRhoAndMaxDepth detector that determines the maximum depth each photon achieves before exiting a Rho bin.  Summation over all MaxDepths produces R(rho).
 * Corrected bug in InfiniteCylinderTissueRegion ContainsPosition method to determine if inside or not within some epsilon value.
