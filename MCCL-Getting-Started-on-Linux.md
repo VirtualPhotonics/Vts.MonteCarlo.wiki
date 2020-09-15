@@ -15,7 +15,7 @@ To run on linux:
 * Make a folder to put the download zip file "mkdir foldername"
 * Download zip file and move to folder "mv MC_vx.x.xBeta.zip foldername"
 * Set current directory to folder "cd foldername" and unzip files "unzip MC_vx.x.xBeta.zip"
-* The file permissions get reset when zip is made, so to set type "chmod 644 *"
+* The file permissions get reset when zip is made, so to set them for all files type "chmod 644 *"
 * Make the MCCL an executable file "chmod 755 mc"
 * To run sample infile "./mc infile=infile_one_layer_all_detectors.txt"
 * Output to the screen will be similar to that shown in figure above will be displayed
