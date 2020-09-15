@@ -19,7 +19,7 @@
 ![MCCL Execution](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Getting-Started-MCCL_MCCLexecution.PNG)
 
 ### Viewing the results using MATLAB
-For linux, Mac and Windows:
+For Linux, Mac and Windows:
 * Requirements: MATLAB R2011b and higher
 * After running a sample infile, a folder will be created in the current directory. For the infile described above, "infile_one_layer_all_detectors.txt", the folder will be named "one_layer_all_detectors"
 * Bring up MATLAB and edit the script file load_results_script.m. Set "datanames = { ' one_layer_all_detectors' };" (see figure below) and save changes
