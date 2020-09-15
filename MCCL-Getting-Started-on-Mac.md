@@ -14,6 +14,7 @@ To run on OSX:
 * Requirements: dotnet runtime 2.1 - instructions [here](https://dotnet.microsoft.com/download/dotnet-core/2.1)
 * Unzip or copy downloaded folder into a desired location
 * Change directory "cd foldername"
+* The file permissions get reset when zip is made, so to set them for all files type "chmod 644 *"
 * Make the MCCL an executable file "chmod 755 mc"
 * To run sample infile "./mc infile=infile_one_layer_all_detectors.txt"
 * Output to the screen will be similar to that shown in figure above will be displayed
