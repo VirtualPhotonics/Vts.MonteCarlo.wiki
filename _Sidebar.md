@@ -18,3 +18,6 @@
   * [Linux](/VirtualPhotonics/Vts.MonteCarlo/wiki/Getting-Started-on-Linux)
   * [Mac](/VirtualPhotonics/Vts.MonteCarlo/wiki/Getting-Started-on-Mac)
   * [Windows](/VirtualPhotonics/Vts.MonteCarlo/wiki/Getting-Started-on-Windows)
+
+### Additional Resources
+  * [Coding Conventions](/VirtualPhotonics/Vts.MonteCarlo/wiki/Coding-Conventions)
