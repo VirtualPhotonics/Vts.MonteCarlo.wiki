@@ -21,3 +21,4 @@
 
 ### Additional Resources
   * [Coding Conventions](/VirtualPhotonics/Vts.MonteCarlo/wiki/Coding-Conventions)
+  * [XML Comments](/VirtualPhotonics/Vts.MonteCarlo/wiki/Visual-Studio-XML-Comment-Tags)
