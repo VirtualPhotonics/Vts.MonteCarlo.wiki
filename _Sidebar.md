@@ -19,6 +19,11 @@
   * [Mac](/VirtualPhotonics/Vts.MonteCarlo/wiki/Getting-Started-on-Mac)
   * [Windows](/VirtualPhotonics/Vts.MonteCarlo/wiki/Getting-Started-on-Windows)
 
+### Other VP Software
+* [VTS MATLAB](/VirtualPhotonics/VTS/wiki/VTS-MATLAB)
+* [WPF Application](/VirtualPhotonics/Vts.Gui.Wpf/wiki)
+* [VTS](/VirtualPhotonics/VTS/wiki)
+
 ### Additional Resources
   * [Coding Conventions](/VirtualPhotonics/Vts.MonteCarlo/wiki/Coding-Conventions)
   * [XML Comments](/VirtualPhotonics/Vts.MonteCarlo/wiki/Visual-Studio-XML-Comment-Tags)
