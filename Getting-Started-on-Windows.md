@@ -23,7 +23,7 @@ Clone the source code from GitHub:
 
 * Type ```git clone https://github.com/VirtualPhotonics/Vts.MonteCarlo.git```
 
-![GitBash](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/getting-started-bash-clone.png)
+![GitBash](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/getting-started-MCCL-bash-clone.png)
 
 * Once the files are cloned, open the solution file in Visual Studio <clone_root>/Vts.MonteCarlo/Vts.MonteCarlo.sln
 
