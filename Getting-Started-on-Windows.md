@@ -59,3 +59,12 @@ dotnet build .\Vts.MonteCarlo.PostProcessor.Test\Vts.MonteCarlo.PostProcessor.Ap
 dotnet test .\Vts.MonteCarlo.PostProcessor.Test\Vts.MonteCarlo.PostProcessor.Application.Test.csproj -c Debug
 dotnet test .\Vts.MonteCarlo.PostProcessor.Test\Vts.MonteCarlo.PostProcessor.Application.Test.csproj -c Release
 ```
+The MCCL command-line application can be accessed here:
+
+`..\Vts.MonteCarlo\Vts.MonteCarlo.CommandLineApplication\bin\Release\netcoreapp2.1`
+
+and can be executed using:
+
+`dotnet mc.dll help`
+
+This will bring up the help for the MCCL with of help topics and sample usage.
