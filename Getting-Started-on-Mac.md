@@ -1,4 +1,4 @@
-These instructions describe how to clone the source code on OSX and build it
+These instructions describe how to clone the source code on Mac and build it
 
 ## Prerequisites
 * To install git in MacOS Catalina, macOS Big Sur, and MacOS Mojave, bring up a terminal window
@@ -25,7 +25,7 @@ More instructions to install powershell can be found [here](https://docs.microso
 ## Getting the source code
 Clone the source code from GitHub using the command:
 ```
-git clone https://github.com/VirtualPhotonics/vts.git
+git clone https://github.com/VirtualPhotonics/Vts.MonteCarlo.git
 ```
 This will create a directory named "VTS-master" in "Downloads" folder (Exact location depends on your download settings). 
 
@@ -38,9 +38,33 @@ pwsh
 ./BuildTestReleaseMCCL.ps1 x.xx.x
 exit
 ```
-The x.xx.x is any version number. Use correct version number. The BuildTestRelease.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
+The x.xx.x is any version number. Use correct version number. The BuildTestReleaseMCCL.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
 
-To execute any application, e.g. Monte Carlo CommandLine (MCCL):
+* Using command line: The Monte Carlo command-line (MCCL) application and the post processor application are .NET Core and can also be built using dotnet build:
+```
+dotnet build src/Vts.MonteCarlo.CommandLineApplication/Vts.MonteCarlo.CommandLineApplication.csproj -c Debug
+dotnet build src/Vts.MonteCarlo.CommandLineApplication/Vts.MonteCarlo.CommandLineApplication.csproj -c Release
+dotnet build src/Vts.MonteCarlo.PostProcessor/Vts.MonteCarlo.PostProcessor.csproj -c Debug
+dotnet build src/Vts.MonteCarlo.PostProcessor/Vts.MonteCarlo.PostProcessor.csproj -c Release
+```
+
+The unit tests can be run using dotnet build and dotnet test on the test projects:
+**MCCL Tests**
+```
+dotnet build src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Debug
+dotnet build src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Release
+dotnet test src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Debug
+dotnet test src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Release
+```
+**MCPP Tests**
+```
+dotnet build src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Debug
+dotnet build src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Release
+dotnet test src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Debug
+dotnet test src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Release
+```
+
+## To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
 cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/netcoreapp2.1
 ```
