@@ -37,6 +37,7 @@ pwsh
 Clone the source code from GitHub using the command:
 ```
 git clone https://github.com/VirtualPhotonics/Vts.MonteCarlo.git
+```
 This will create a directory "Vts.MonteCarlo" in your current directory.
 ## Building the Code    
 * Using powershell:
@@ -48,7 +49,7 @@ exit
 ```
 The 4.10.0 is any version number you'd like to specify. The BuildTestReleaseMCCL.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
 
-The Monte Carlo command-line (MCCL) application and the post processor application are .NET Core and can also be built using dotnet build:
+## The Monte Carlo command-line (MCCL) application and the post processor application are .NET Core and can also be built using dotnet build:
 
 `dotnet build src/Vts.MonteCarlo.CommandLineApplication/Vts.MonteCarlo.CommandLineApplication.csproj -c Debug`
 
@@ -81,7 +82,7 @@ The unit tests can be run using dotnet build and dotnet test on the test project
 `dotnet test src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Release`
 
 
-To execute any application, e.g. Monte Carlo CommandLine (MCCL):
+## To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
 cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/netcoreapp2.1/
 ```
