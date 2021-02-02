@@ -6,7 +6,7 @@
 * [Editing infiles](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Editing-infiles)
 * [Examples](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Examples)
 * [Capabilities & Implementation](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Capabilities-And-Implementation)
-* [Source Definitions](/VirtualPhotonics/VTS/wiki/documents/2021_01_27_LightSources-V7.pdf)
+* [Source Definitions](/VirtualPhotonics/Vts.MonteCarlo/wiki/documents/2021_01_27_LightSources-V7.pdf)
 * [Post Processor](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Post-Processor)
 * [Inverse Solutions](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Inverse-Solutions)
 * [References](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-References)
