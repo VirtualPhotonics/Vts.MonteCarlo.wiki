@@ -29,7 +29,7 @@ For linux, Mac and Windows:
 * After running a sample infile, a folder will be created in the current directory. For the infile described above, "infile_one_layer_all_detectors.txt", the folder will be named "one_layer_all_detectors"
 * Bring up MATLAB or Octave and edit the script file load_results_script.m. Set "datanames = { ' one_layer_all_detectors' };" (see figure below) and save changes
 * For Octave users, if the infile in the datanames folder is not found make sure that "outdir" is set to the absolute location of that folder (not relative)
-* Execute this script by typing "load_results_script" at the MATLAB prompt
+* Execute this script by typing "load_results_script" at the MATLAB or Octave prompt
 * Plots of the all detector results specified in the infile will come to the screen
 
 ![Load Results Script](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Getting-Started-MCCL_editingloadresultsscript.PNG)
