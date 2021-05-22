@@ -4,7 +4,7 @@ The ability to run a single Monte Carlo simulation across multiple CPUs can be i
 ```
 mc cpucount=8 infile=myinfile.txt
 ```
-## Usage Notes:
+## Usage Notes
 1. If there are only 4 CPUs resident on the computer, four simulations will be started and the remaining four will be started as the first four finish.
 2. If the N, total photons to be launched, specified in the infile is not divisible by 8, the number of resulting photons that are run is floor(N/8)*8.  The normalization of the results will be determined by this number instead of N.
 
