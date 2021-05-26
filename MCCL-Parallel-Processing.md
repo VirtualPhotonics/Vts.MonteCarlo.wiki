@@ -7,6 +7,7 @@ mc cpucount=8 infile=myinfile.txt
 ## Usage Notes
 1. If there are only 4 CPUs resident on the computer, four simulations will be started and the remaining four will be started as the first four finish.
 2. If the N, total photons to be launched, specified in the infile is not divisible by 8, the number of resulting photons that are run is floor(N/8)*8.  The normalization of the results will be determined by this number instead of N.
+3. You can set "cpucount=all".  It uses "Environment.ProcessorCount" to determine how many CPUs are available. This should only be done on a private computer.  On a public cluster too many CPUs might be specified and it might take a long time to wait for that many to become available (see timing results below).
 
 ## Technical Information
 1. To ensure that the random number generator used on the different CPUs generates streams that are uncorrelated, we employ the Dynamic Creator Mersenne Twister (https://github.com/MersenneTwister-Lab/dcmt).  This Dynamic Creator Mersenne Twister (dcmt) finds sub-streams within the original Mersenne Twister (MT) that do not overlap and are long enough to encompass all random numbers needed in a simulation.
