@@ -14,8 +14,7 @@ mc cpucount=8 infile=myinfile.txt
 3. We ran timing studies on the University of California, Irvine High Performance Cluster (https://rcic.uci.edu/hpc3/index.html).  The sample infile=infile_one_layer_ROfRho_FluenceOfRhoAndZ.txt was used in all of the simulations.  The number of photons launched N was set to 1e5, 1e6 and 1e7 and cpucount was set to 1, 2, 4 and 8 (16 was tried however it took a long time before 16 were available).  We obtained the following timing results in seconds:
 
 | N | cpucount=1 | cpucount=2 | cpucount=4 | cpucount=8 |
-----|------------|------------|------------|------------|
----: | ---: | ---: | ---: | ---: |
+---:|       ---: |       ---: |       ---: |       ---: |
 | 1e7 | 38901  | 17779  | 17151 | 16980 |
 | 1e6 | 3051  | 1815  | 1698 | 1350 |
 | 1e5 | 448   | 178 | 184 | 208 |
