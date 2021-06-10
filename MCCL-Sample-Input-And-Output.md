@@ -8,5 +8,7 @@
 ### Sample Output
 
 * This is what was output to my Linux screen:
+![MCCL Execution](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/MCCL-Sample-Input-And-Output_sample_output.png)
+
 * To plot results, again follow instructions on the "Getting Started" to edit load_results_script.m and modify "datanames" to be "one_layer_ROfRho_FluenceOfRhoAndZ": datanames = { 'one_layer_ROfRho_FluenceOfRhoAndZ ' };
 * Open MATLAB or Octave and run load_results_script.m.  This is what plots should be displayed:
