@@ -16,3 +16,8 @@
 ![MCCL ROfRhoPlot](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/MCCL-Sample-Input-And-Output_ROfRho.png)
 
 ![MCCL FluenceOfRhoAndZPlot](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/MCCL-Sample-Input-And-Output_FluenceOfRhoAndZ.png)
+
+### Comments about the plots
+
+* Notice on the ROfRho plot that the plot rises at the last rho bin.  This is because the photons that exit the tissue beyond the last rho bin will get tallied to the last rho bin.  We do that so that when the tallies in all bins are un-normalized by the area of the respective circular ring and summed, total diffuse reflectance results.
+* Similarly for the FluenceOfRhoAndZ, the last rho and z bins capture the tallies beyond those bins and so the edge of the fluence plot looks brighter.
