@@ -1,0 +1,12 @@
+### Sample Input
+
+* Please refer to the "Getting Started" pages to generate sample infiles using the command line argument "geninfiles"
+* One of the infiles generated is infile_one_layer_ROfRho_FluenceOfRhoAndZ.txt
+* Edit the file and specify the number of photons to be launched to be 10,000: "N": 10000,
+* Run the file according to the instructions on the "Getting Started" pages for your particular system (Linux, Windows, Mac)
+
+### Sample Output
+
+* This is what was output to my Linux screen:
+* To plot results, again follow instructions on the "Getting Started" to edit load_results_script.m and modify "datanames" to be "one_layer_ROfRho_FluenceOfRhoAndZ": datanames = { 'one_layer_ROfRho_FluenceOfRhoAndZ ' };
+* Open MATLAB or Octave and run load_results_script.m.  This is what plots should be displayed:
