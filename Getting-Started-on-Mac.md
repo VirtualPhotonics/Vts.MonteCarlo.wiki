@@ -70,10 +70,10 @@ cd Vts.MonteCarlo.CommandLineApplication/bin/Debug/netcoreapp2.1
 ```
 To generate sample infiles for MCCL
 ```
-dotnet mc.dll geninfiles
+./mc geninfiles
 ```
 To run MCCL with sample infile
 ```
-dotnet mc.dll infile=infile_one_layer_all_detectors.txt
+./mc infile=infile_one_layer_all_detectors.txt
 
 ```
