@@ -14,7 +14,7 @@ brew doctor
 brew install git
 ```
 
-* An installation of dotnet core 3.1 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet-core/3.1)
+* An installation of dotnet core 5.0 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet/5.0)
 * An installation of powershell, on OSX the commands are:
 ```
 brew cask install powershell
