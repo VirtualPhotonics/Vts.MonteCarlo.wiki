@@ -9,7 +9,7 @@
     * Vts.dll - the VTS library and other libraries necessary to executing MCCL
 
 ### Running a sample input file on OSX:
-* Requirements: dotnet runtime 2.1 - instructions [here](https://dotnet.microsoft.com/download/dotnet-core/2.1)
+* Requirements: dotnet runtime 5.0 - instructions [here](https://dotnet.microsoft.com/download/dotnet/5.0)
 * Unzip or copy downloaded folder into a desired location
 * Change directory "cd foldername"
 * The file permissions get reset when zip is made, so to set them for all files type "chmod 644 *"
