@@ -1,27 +1,34 @@
 These instructions describe how to clone the source code on linux and build it
 
 ## Prerequisites
-* An installation of git.  To install on Ubuntu 18.04, bring up a terminal window and type:
+* An installation of git.  To install on Ubuntu 20.04, bring up a terminal window and type:
 ```
 sudo apt-get update
 sudo apt-get install git
 git config --global user.name "yournamehere"
 git config --global user.email "youremailaddresshere"
 ```
-* An installation of dotnet 3.1 runtime, on Ubuntu 18.04 the commands are:
+* An installation of dotnet 5.0 runtime, on Ubuntu 20.04 the commands are:
 ```
-wget https://packages.microsoft.com/config/ubuntu/18.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
+wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 sudo dpkg -i packages-microsoft-prod.deb
+sudo apt-get update; \
+  sudo apt-get install -y apt-transport-https && \
+  sudo apt-get update && \
+  sudo apt-get install -y dotnet-sdk-5.0
+sudo apt-get update; \
+  sudo apt-get install -y apt-transport-https && \
+  sudo apt-get update && \
+  sudo apt-get install -y aspnetcore-runtime-5.0
+```
+* An installation of powershell, on Ubuntu 20.04 the commands are:
+```
+# Update the list of packages
 sudo apt-get update
-sudo apt-get install -y apt-transport-https 
-sudo apt-get update 
-sudo apt-get install -y dotnet-runtime-3.1
-sudo apt-get install -y dotnet-sdk-3.1
-```
-* An installation of powershell, on Ubuntu 19.04 the commands are:
-```
+# Install pre-requisite packages.
+sudo apt-get install -y wget apt-transport-https software-properties-common
 # Download the Microsoft repository GPG keys
-wget -q https://packages.microsoft.com/config/ubuntu/18.04/packages-microsoft-prod.deb
+wget -q https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb
 # Register the Microsoft repository GPG keys
 sudo dpkg -i packages-microsoft-prod.deb
 # Update the list of products
