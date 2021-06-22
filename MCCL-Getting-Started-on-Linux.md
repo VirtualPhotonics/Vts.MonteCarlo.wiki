@@ -9,7 +9,7 @@
     * Vts.dll - the VTS library and other libraries necessary to executing MCCL
 
 ### Running a sample input file on Linux:
-* Requirements: dotnet runtime 2.1 - instructions [here](https://dotnet.microsoft.com/download/dotnet-core/2.1)
+* Requirements: dotnet runtime 5.0 - instructions [here](https://dotnet.microsoft.com/download/dotnet/5.0)
 * Make a folder to put the download zip file "mkdir foldername"
 * Download zip file and move to folder "mv MC_vx.x.xBeta.zip foldername"
 * Set current directory to folder "cd foldername" and unzip files "unzip MC_vx.x.xBeta.zip"
