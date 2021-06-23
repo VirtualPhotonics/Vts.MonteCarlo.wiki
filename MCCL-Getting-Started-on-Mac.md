@@ -2,7 +2,7 @@
 ### Download the application from GitHub:
 
 * Download latest version for your operating system from [Releases](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/)
-* Once the zip file has been downloaded, open a terminal window, cd to the zip directory and unzip contents by using 
+* Once the zip file has been downloaded, open a terminal window, "cd" to the directory the zip is in and unzip contents by using 
 command "unzip"
 * The downloaded files include:
     * mc - the MCCL executable
