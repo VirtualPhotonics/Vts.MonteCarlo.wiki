@@ -5,6 +5,7 @@ Validation of Monte Carlo simulation solutions to the radiative transport equati
 We have shown that our Monte Carlo results are consistent with MCML (https://omlc.org/software/mc/mcml/).  We compared the MCML executable results with our Monte Carlo release 5.1.0.  Setup:
 * Source: point source
 * Tissue: two layer with air above n=1.0
+
   | layer | thickness [mm] | mua/mm | mus/mm | g  | n  |
       ---:|             --:|     --:|     --:| --:| --:|
   |   1   |    0.1         |  2.0   |  20.0  | 0.7| 1.3|
