@@ -21,4 +21,10 @@ We have shown that our Monte Carlo results are consistent with MCML (https://oml
 | total absorbed energy | 0.8780 | 0.8786 +/- 0.0002 | 0.8780 +/- 0.0002 |
 | total diffuse transmittance | 0.0 | 0.0 | 0.0 | 
 
+* Reflectance vs rho: MCML with RR turned on compared to MCCL without RR and 1sigma error bars:
+
 ![ROfRhoCompare](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Validation-Consistency-rofrho_compare.png)
+
+* Absorbed Energy vs rho and z: MCML with RR turned on compared to MCCL without RR:
+
+![AOfRhoAndZCompare](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Validation-Consistency-aofrhoandz_compare.png)
