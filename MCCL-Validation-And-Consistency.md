@@ -13,6 +13,7 @@ We have shown that our Monte Carlo results are consistent with MCML (https://oml
 
 * Detectors: Total specular, total diffuse reflectance, total absorbed energy, total diffuse transmittance, reflectance vs rho, and absorbed energy vs rho and z
 * MCNP utilizes Russian Roulette (RR) with threshold 0.0001.  We performed the MCCL simulations with and without RR. 
+* Comparison Results:
 
 | tally |  MCML | MCCL wo RR +/- 1sigma | MCCL w RR |
 | ---   |  ---  |   ---           | --- |
