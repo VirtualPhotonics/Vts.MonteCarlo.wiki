@@ -11,3 +11,4 @@ We currently have code in the MATLAB interop to run inverse problem solutions us
 * load_for_inv_results.m - this is a subset of load_results_script.m that loads the results for ROfRho, pMCROfRho, dMCdROfRhodMua and dMCdROfRhodMus, the forward reflectance estimates and derivatives
 * Make sure that the "jsonlab" folder is in the MATLAB/Octave "path"
 * sub_ops.sh (for Linux and Mac) - this is a bash shell script that fills in the infile used by the Monte Carlo simulation.  Windows adds line endings that are not compatible with Linux.  To correct this, please run "dos2unix sub_ops.sh" before running mc_inverse.m.
+* replace_string.ps1 (for Windows) - this is a powershell script that fills in the infile used by the Monte Carlo simulation.
