@@ -6,19 +6,10 @@ We have shown that our Monte Carlo results are consistent with MCML (https://oml
 * Source: point source launched with N=1e6 photons
 * Tissue: two layer with air above n=1.0
 
-| layer | thickness [mm] | $\alpha$<sub>a</sub>/mm | $\mu$<sub>s</sub>/mm | g    | n    |
+| layer | thickness [mm] | $\\mu$<sub>a</sub>/mm | $\\mu$<sub>s</sub>/mm | g    | n    |
 |   --- |           --- |   --- |   --- | --- | --- |
 |   1   |    0.1         |  2.0   |  20.0  | 0.7  | 1.3  |
 |   2   |   Inf          |  1.0   |  20.0  | 0.9  | 1.4  | 
-
-
-
-| name  | greek    |
-|-------|----------|
-| alpha | $\alpha$ |
-| beta  | $\beta$  |
-| gamma | $\gamma$ |
-| delta | $\delta$ |
 
 * Detectors: Total specular, total diffuse reflectance, total absorbed energy, total diffuse transmittance, reflectance vs rho, and absorbed energy vs rho and z
 * MCNP utilizes Russian Roulette (RR) with threshold 0.0001.  We performed the MCCL simulations with and without RR. 
