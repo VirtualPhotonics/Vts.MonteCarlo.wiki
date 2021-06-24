@@ -20,3 +20,5 @@ We have shown that our Monte Carlo results are consistent with MCML (https://oml
 | total diffuse reflectance | 0.1050 | 0.1046 +/- 0.0002 | 0.1049 +/- 0.0002 |
 | total absorbed energy | 0.8780 | 0.8786 +/- 0.0002 | 0.8780 +/- 0.0002 |
 | total diffuse transmittance | 0.0 | 0.0 | 0.0 | 
+
+![ROfRhoCompare](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Validation-Consistency-rorho_compare.png)
