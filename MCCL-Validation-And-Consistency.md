@@ -2,7 +2,7 @@
 Validation of Monte Carlo simulation solutions to the radiative transport equation (RTE) can only be performed on simple model problems which have an analytic solution to the RTE.  One example is the bidirectional slab problem.  In our unit tests we execute a Monte Carlo simulation in a slab with bidirectional scattering and compare the results to the analytic solution to this problem.
 
 ### Comparison with MCML
-We have compared our Monte Carlo results with MCML (https://omlc.org/software/mc/mcml/).  We used the MCML executable mcml.exe and our MCCL release 5.1.0.  Setup:
+We have compared our Monte Carlo results with MCML (https://omlc.org/software/mc/mcml/).  We used the MCML executable mcml.exe and our MCCL release 6.0.  Setup:
 * Source: point source launched with N=1e6 photons
 * Tissue: two layer with air above n=1.0
 
