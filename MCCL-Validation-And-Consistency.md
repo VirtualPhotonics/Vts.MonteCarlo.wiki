@@ -15,7 +15,7 @@ We have compared our Monte Carlo results with MCML (https://omlc.org/software/mc
 * MCML utilizes Russian Roulette (RR) with threshold 0.0001.  We performed the MCCL simulations with (using same threshold) and without RR. 
 * Comparison Results:
 
-| tally |  MCML | MCCL wo RR +/- 1sigma | MCCL w RR |
+| tally |  MCML | MCCL wo RR +/- 1sigma | MCCL w RR +/- 1sigma|
 | ---   |  ---  |   ---           | --- |
 | specular reflectance | 0.0170 | 0.0168 | 0.0171 +/- 0.0001 |
 | total diffuse reflectance | 0.1050 | 0.1046 +/- 0.0002 | 0.1049 +/- 0.0002 |
