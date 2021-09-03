@@ -17,8 +17,8 @@ We have compared our Monte Carlo results with MCML (https://omlc.org/software/mc
 
 | tally |  MCML | MCCL w RR +/- 1sigma | MCCL wo RR +/- 1sigma|
 | ---   |  ---  |   ---           | --- |
-| specular reflectance | 0.0171 +/- 0.0001 | 0.0170 +/- 0.0001 | 0.0168 +/- 0.0001 |
-| total diffuse reflectance | 0.1049 +/- 0.0002 | 0.1050 +/- 0.0002 | 0.1046 +/- 0.0002 |
+| specular reflectance | 0.0170 | 0.0171 +/- 0.0001 | 0.0168 +/- 0.0001 |
+| total diffuse reflectance | 0.1050 | 0.1049 +/- 0.0002 | 0.1046 +/- 0.0002 |
 | total absorbed energy | 0.8780 | 0.8780 +/- 0.0002 | 0.8786 +/- 0.0002 |
 | total diffuse transmittance | 0.0 | 0.0 | 0.0 | 
 
