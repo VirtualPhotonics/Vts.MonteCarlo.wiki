@@ -2,8 +2,7 @@
 ### Download the application from GitHub:
 
 * Download latest version for your operating system from [Releases](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/)
-* Once the zip file has been downloaded, open a terminal window, "cd" to the directory the zip is in and unzip contents by using 
-command "unzip"
+* Once the zip file has been downloaded, extract or unzip contents. Sometimes MacOS fails to unzip it properly. If the unzip files do not contain a folder named "jsonlab", use the command line option: open a terminal window, "cd" to the directory the zip is in and unzip contents by using command "unzip MC_vxxx_Mac_x64.zip " (replace xxx with the version number).
 * The downloaded files include:
     * mc - the MCCL executable
     * *.m, jsonlab folder - MATLAB scripts to enable viewing the results using MATLAB
