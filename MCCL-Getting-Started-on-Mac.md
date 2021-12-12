@@ -2,19 +2,21 @@
 ### Download the application from GitHub:
 
 * Download latest version for your operating system from [Releases](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/)
-* Once the zip file has been downloaded, extract or unzip contents. Sometimes MacOS fails to unzip it properly. If the unzip files do not contain a folder named "jsonlab", use the command line option: open a terminal window, "cd" to the directory the zip is in and unzip contents by using command "unzip MC_vxxx_Mac_x64.zip " (replace xxx with the version number).
+* Once the zip file has been downloaded, extract or unzip contents. 
 * The downloaded files include:
     * mc - the MCCL executable
-    * *.m, jsonlab folder - MATLAB scripts to enable viewing the results using MATLAB
+    * *.m - MATLAB scripts to enable viewing the results using MATLAB
     * Vts.dll - the VTS library and other libraries necessary to executing MCCL
+    * "jasonlab" folder
+* If the unzip files do not contain a folder named "jsonlab", use the command line option: open a terminal window, "cd" to the directory the zip is in. Unzip contents to a new folder ("MCCL") by using command "unzip MC_vxxx_Mac_x64.zip -d ./MC_vxxx_Mac_x64" (replace xxx with the version number). 
 
 ### Running a sample input file on OSX:
-* Requirements: dotnet runtime 5.0 - instructions [here](https://dotnet.microsoft.com/download/dotnet/5.0)
-* Unzip or copy downloaded folder into a desired location
-* Change directory "cd foldername"
+* Download and install dotnet runtime 5.0 - instructions [here](https://dotnet.microsoft.com/download/dotnet/5.0).
+* Change directory to unzipped folder ("cd MC_vxxx_Mac_x64")
 * The file permissions get reset when zip is made, so to set them for all files type "chmod 644 *"
 * Make the MCCL an executable file "chmod 755 mc"
 * To generate sample infiles type "./mc geninfiles". The sample input files are named infile_*, where * indicates the source, tissue and detector definitions designated within the file. Note that the default source definition is a point source perpendicular to the tissue surface and when the infile has this source definition, it is not part of the name. For example, the infile "infile_one_layer_all_detectors.txt" designates a point source, one layer tissue and all detectors currently available.
+* If you get "**mc cannot be opened because the developer cannot be verified**" error, open "Security and Privacy" setting of your Mac and allow the application. 
 * To run sample infile "./mc infile=infile_one_layer_all_detectors.txt"
 * Output to the screen will be similar to that shown in figure above will be displayed
 * Output will be in folder named by infile "OutputName"
