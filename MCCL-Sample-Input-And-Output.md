@@ -35,8 +35,8 @@ datanames = { 'one_layer_ROfRho_FluenceOfRhoAndZ ' };
 * Notice that this infile has "InputFolder" defined as "infinite_cylinder_AOfXAndYAndZ" and an associated "Infile" defined as "infinite_cylinder_AOfXAndYAndZ" which identify where to find the previously generated absorbed energy results
 * The "InitialTissueIndex" set to 3 specifies that the infinite cylinder region will be the fluorescent region (tissue region indices start at 0 and index through the layers, then index through the inclusions)
 * The "SamplingMethod" can be set to "CDF" or "Uniform": 
- * "CDF" creates a cumulative density function (CDF) from the absorbed energy map and samples the starting locations of the fluorescent photons using the CDF and starts the photons with weight=1
- * "Uniform" samples the starting locations uniformly from the fluorescent region and starts the photons with weight equal to the absorbed energy in that voxel  
- * Both methods are statistically equivalent, however the advantage of one over the other is problem specific
+  * "CDF" creates a cumulative density function (CDF) from the absorbed energy map and samples the starting locations of the fluorescent photons using the CDF and starts the photons with weight=1
+  * "Uniform" samples the starting locations uniformly from the fluorescent region and starts the photons with weight equal to the absorbed energy in that voxel  
+  * Both methods are statistically equivalent, however the advantage of one over the other is problem specific
 
 ### Sample Output
