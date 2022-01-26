@@ -23,3 +23,20 @@ datanames = { 'one_layer_ROfRho_FluenceOfRhoAndZ ' };
 
 * Notice on the ROfRho plot that the plot rises at the last rho bin.  This is because the photons that exit the tissue beyond the last rho bin will get tallied to the last rho bin.  We do that so that when the tallies in all bins are un-normalized by the area of the respective circular ring and summed, total diffuse reflectance results.
 * Similarly for the FluenceOfRhoAndZ, the last rho and z bins capture the tallies beyond those bins and so the edge of the fluence plot looks brighter.
+
+## Fluorescent embedded, infinite cylinder
+### Sample Input
+* One of the infiles generated is [infile_infinite_cylinder_AOfXAndYAndZ.txt](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Sample-Input-AOfXAndYAndZ)
+* Edit the file and specify the number of photons to be launched to be 10,000: "N": 10000,
+* Run the file according to the instructions on the "Getting Started" pages for your particular system (Linux, Windows, Mac)
+* Results of this simulation will be in the folder named "infinite_cylinder_AOfXAndYAndZ" and contain absorbed energy results as a function of Cartesian coordinates (x,y,z)
+* Another infile generated using "geninfiles" is [infile_fluorescence_emission_AOfXAndYAndZ_source_infinite_cylinder.txt](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Sample-Input-AOfXAndYAndZ-fluorescence)
+* Edit the file and specify the number of photons to be 10,000: "N": 10000, 
+* Notice that this infile has "InputFolder" defined as "infinite_cylinder_AOfXAndYAndZ" and an associated "Infile" defined as "infinite_cylinder_AOfXAndYAndZ" which identify where to find the previously generated absorbed energy results
+* The "InitialTissueIndex" set to 3 specifies that the infinite cylinder region will be the fluorescent region (tissue region indices start at 0 and index through the layers, then index through the inclusions)
+* The "SamplingMethod" can be set to "CDF" or "Uniform": 
+** "CDF" creates a cumulative density function (CDF) from the absorbed energy map and samples the starting locations of the fluorescent photons using the CDF and starts the photons with weight=1
+** "Uniform" samples the starting locations uniformly from the fluorescent region and starts the photons with weight equal to the absorbed energy in that voxel  
+** Both methods are statistically equivalent, however the advantage of one over the other is problem specific
+
+### Sample Output
