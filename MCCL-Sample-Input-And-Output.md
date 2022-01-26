@@ -1,3 +1,4 @@
+## Homogeneous tissue, R(rho), Fluence(rho,z)
 ### Sample Input
 
 * Please refer to the "Getting Started" pages to generate sample infiles using the command line argument "geninfiles"
