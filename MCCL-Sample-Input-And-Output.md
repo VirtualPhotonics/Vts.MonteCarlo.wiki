@@ -25,7 +25,7 @@ datanames = { 'one_layer_ROfRho_FluenceOfRhoAndZ ' };
 * Notice on the ROfRho plot that the plot rises at the last rho bin.  This is because the photons that exit the tissue beyond the last rho bin will get tallied to the last rho bin.  We do that so that when the tallies in all bins are un-normalized by the area of the respective circular ring and summed, total diffuse reflectance results.
 * Similarly for the FluenceOfRhoAndZ, the last rho and z bins capture the tallies beyond those bins and so the edge of the fluence plot looks brighter.
 
-## Fluorescent embedded, infinite cylinder
+## Fluorescent embedded, infinite cylinder along the y-axis
 ### Sample Input
 * One of the infiles generated is [infile_infinite_cylinder_AOfXAndYAndZ.txt](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Sample-Input-AOfXAndYAndZ)
 * Edit the file and specify the number of photons to be launched to be 10,000: "N": 10000,
