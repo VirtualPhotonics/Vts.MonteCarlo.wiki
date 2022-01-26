@@ -1,7 +1,7 @@
 ### Sample Input
 
 * Please refer to the "Getting Started" pages to generate sample infiles using the command line argument "geninfiles"
-* One of the infiles generated is infile_one_layer_ROfRho_FluenceOfRhoAndZ.txt
+* One of the infiles generated is [infile_one_layer_ROfRho_FluenceOfRhoAndZ.txt](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Sample-Input-ROfRho-FluenceOfRhoAndZ)
 * Edit the file and specify the number of photons to be launched to be 10,000: "N": 10000,
 * Run the file according to the instructions on the "Getting Started" pages for your particular system (Linux, Windows, Mac)
 
