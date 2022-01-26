@@ -27,6 +27,7 @@ datanames = { 'one_layer_ROfRho_FluenceOfRhoAndZ ' };
 
 ## Fluorescent embedded, infinite cylinder along the y-axis
 ### Sample Input
+
 * One of the infiles generated is [infile_infinite_cylinder_AOfXAndYAndZ.txt](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Sample-Input-AOfXAndYAndZ)
 * Edit the file and specify the number of photons to be launched to be 10,000: "N": 10000,
 * Run the file according to the instructions on the "Getting Started" pages for your particular system (Linux, Windows, Mac)
@@ -41,3 +42,19 @@ datanames = { 'one_layer_ROfRho_FluenceOfRhoAndZ ' };
   * Both methods are statistically equivalent, however the advantage of one over the other is problem specific
 
 ### Sample Output
+
+* To plot excitation results, again edit load_results_script.m and modify "datanames": 
+datanames = { 'infinite_cylinder_AOfXAndYAndZ ' };
+* Open MATLAB or Octave and run load_results_script.m.  This is the plot displayed:
+
+![MCCL AOfXAndYAndZPlot](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/MCCL-Sample-Input-And-Output_AOfXAndYAndZatY0.png)
+
+* To plot emission results, again edit load_results_script.m and modify "datanames": 
+datanames = { 'fluorescence_emission_AOfXAndYAndZ_source_infinite_cylinder' };
+* Open MATLAB or Octave and run load_results_script.m.  This is the plot displayed:
+
+![MCCL Fluorescence](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/MCCL-Sample-Input-And-Output_ROfXatY0.png)
+
+### Comments about the plots
+
+* The fluorescence results have not been multiplied by quantum efficiency or any other conversion factors
