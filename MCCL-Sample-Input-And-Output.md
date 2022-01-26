@@ -21,6 +21,7 @@ datanames = { 'one_layer_ROfRho_FluenceOfRhoAndZ ' };
 
 ### Comments about the plots
 
+* The smoothness of both plots will increase if more photons are specified.
 * Notice on the ROfRho plot that the plot rises at the last rho bin.  This is because the photons that exit the tissue beyond the last rho bin will get tallied to the last rho bin.  We do that so that when the tallies in all bins are un-normalized by the area of the respective circular ring and summed, total diffuse reflectance results.
 * Similarly for the FluenceOfRhoAndZ, the last rho and z bins capture the tallies beyond those bins and so the edge of the fluence plot looks brighter.
 
