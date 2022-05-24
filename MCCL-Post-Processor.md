@@ -1,6 +1,6 @@
 # Monte Carlo Post-Processor (MCPP)
 
-The Monte Carlo Post-Processor (MCPP) comes bundled with the Monte Carlo Command Line Application (MCCL) download (see [Downloads](https://github.com/VirtualPhotonics/VTS/wiki/Downloads) link on right hand panel).  The MCPP is used to post-process a baseline MCCL simulation and generate results quickly without running another simulation.  Pertinent information for each photon from the baseline simulation is stored in a database then retrieved by the MCPP to provide detector results. The MCPP is useful:
+The Monte Carlo Post-Processor (MCPP) comes bundled with the Monte Carlo Command Line Application (MCCL) download (see [Downloads](https://github.com/VirtualPhotonics/VTS/wiki/Downloads) link on right hand panel).  The MCPP is used to post-process a baseline MCCL simulation and generate results quickly without running another simulation.  Reflected and/or transmitted photons can be saved, each to their own database. Pertinent information for each photon from the baseline simulation is stored in a database then retrieved by the MCPP to provide detector results. The MCPP is useful:
 1. when you would like to change detector bin sizes and regenerate the results,
 2. to generate results for various mua values in the tissue using Beer's law, and
 3. to run perturbation Monte Carlo.
@@ -15,9 +15,10 @@ This would be useful, for example, when you'd like to generate detector results 
 
 **To generate the database**:
 1. Follow the directions to download the application and unzip for [Linux](https://github.com/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started-on-Linux), [Mac](https://github.com/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started-on-Mac) or [Windows](https://github.com/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started-on-Windows)
-2. Copy the sample MCCL infile "infile_pMC_one_layer_ROfRho_DAW.txt" to a file name of your choice.  This will save your edits in case you happen to run geninfiles again and overwrite the file. This infile provides a template of how to generate the baseline database.  
-3. Edit the new infile.  In the "Options" section of the infile, under "Databases", a "DiffuseReflectance" database is shown.  The "DiffuseReflectance" option is specified if diffuse reflectance type detectors are needed (for diffuse transmittance detectors "DiffuseTransmittance" would be used, for specular reflectance "SpecularReflectance" would be used). Add any reflectance detectors as you would normally (see [MCCL:Editing infiles](https://github.com/VirtualPhotonics/VTS/wiki/MCCL-Editing-infiles) on right side panel for more information).
-4. Run MCCL with this infile. Type on windows
+2. The steps that are described next pertain to specifying a reflectance database.  Similar steps can be performed to add in or substitute a transmittance database.
+3. Copy the sample MCCL infile "infile_pMC_one_layer_ROfRho_DAW.txt" to a file name of your choice.  This will save your edits in case you happen to run geninfiles again and overwrite the file. This infile provides a template of how to generate the baseline database.  
+4. Edit the new infile.  In the "Options" section of the infile, under "Databases", a "DiffuseReflectance" database is shown.  The "DiffuseReflectance" option is specified if diffuse reflectance type detectors are needed (for diffuse transmittance detectors "DiffuseTransmittance" would be added in or substituted, for specular reflectance "SpecularReflectance" would be used). Add any reflectance detectors as you would normally (see [MCCL:Editing infiles](https://github.com/VirtualPhotonics/VTS/wiki/MCCL-Editing-infiles) on right side panel for more information).
+5. Run MCCL with this infile. Type on windows
 ```
 mc infile=infile_pMC_one_layer_ROfRho_DAW.txt
 ```
