@@ -17,7 +17,7 @@
 * [References](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-References)
 * [FAQ](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-FAQ)
 * [Latest Downloads](/VirtualPhotonics/Vts.MonteCarlo/wiki/Downloads)
-* [Releases](/VirtualPhotonics/Vts.MonteCarlo/releases/)
+* [Releases](/VirtualPhotonics/Vts.MonteCarlo/releases/tag/Version_6.2)
 
 ### MCCL Source Code
   * [Linux](/VirtualPhotonics/Vts.MonteCarlo/wiki/Getting-Started-on-Linux)
