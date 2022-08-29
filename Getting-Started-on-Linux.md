@@ -1,7 +1,7 @@
 These instructions describe how to clone the source code on linux and build it
 
 ## Prerequisites
-* An installation of git.  To install on Ubuntu 20.04, bring up a terminal window and type:
+* An installation of git.  To install on Ubuntu 22.04, bring up a terminal window and type:
 ```
 sudo apt-get update
 sudo apt-get install git
