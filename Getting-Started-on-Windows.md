@@ -3,10 +3,10 @@ These instructions describe how to clone the source code on windows and build it
 ## Prerequisites
 * We assume you have Git installed locally (https://git-scm.com/) or any application like SourceTree (https://www.sourcetreeapp.com) for visualizing Git repositories.
 * Create a GitHub account if you would like to contribute to the project, click Sign up at the top of this page.
-* The solution **Vts.MonteCarlo.sln** contains 3 .NET Core 5.0 projects so you will need Visual Studio 2019 and all the latest updates and service packs. If .NET Core 5.0 is still not recognized install the [.NET Core 5.0 SDK](https://dotnet.microsoft.com/download/dotnet/5.0)
-* The solution requires the .NET Core Runtime 5.0 if you do not have a version of Visual Studio including this runtime or to build without Visual Studio, download the following:
-  * [.NET Core Runtime 5.0](https://dotnet.microsoft.com/download/dotnet/5.0)
-  * [Microsoft Build Tools 2019](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=15)
+* The solution **Vts.MonteCarlo.sln** contains 3 .NET 5.0 projects so you will need Visual Studio 2022 or Visual Studio Code and all the latest updates and service packs. If .NET 6.0 is still not recognized install the [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
+* The solution requires the .NET Runtime 6.0 if you do not have a version of Visual Studio including this runtime or to build without Visual Studio, download the following:
+  * [.NET Runtime 6.0](https://dotnet.microsoft.com/download/dotnet/6.0)
+  * [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
 
 ## Additional Resources
 Proud to use:<br/>
