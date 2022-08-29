@@ -11,7 +11,7 @@
 * If the unzip files do not contain a folder named "jsonlab", use the command line option: open a terminal window, "cd" to the directory the zip is in. Unzip contents to a new folder ("MCCL") by using command "unzip MC_vxxx_Mac_x64.zip -d ./MC_vxxx_Mac_x64" (replace xxx with the version number). 
 
 ### Running a sample input file on OSX:
-* Download and install dotnet runtime 5.0 - instructions [here](https://dotnet.microsoft.com/download/dotnet/5.0).
+* Download and install dotnet runtime 6.0 - instructions [here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0).
 * Change directory to unzipped folder ("cd MC_vxxx_Mac_x64")
 * The file permissions get reset when zip is made, so to set them for all files type "chmod 644 *"
 * Make the MCCL an executable file "chmod 755 mc"
