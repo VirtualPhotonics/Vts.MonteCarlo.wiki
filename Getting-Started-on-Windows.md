@@ -60,7 +60,7 @@ dotnet test .\Vts.MonteCarlo.PostProcessor.Test\Vts.MonteCarlo.PostProcessor.App
 ```
 The MCCL command-line application can be accessed here:
 
-`..\Vts.MonteCarlo\Vts.MonteCarlo.CommandLineApplication\bin\Release\net5.0`
+`..\Vts.MonteCarlo\Vts.MonteCarlo.CommandLineApplication\bin\Release\net6.0`
 
 and can be executed using:
 
