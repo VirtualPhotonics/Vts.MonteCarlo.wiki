@@ -75,7 +75,7 @@ dotnet test Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Appli
 
 ## To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
-cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/net5.0/
+cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/net6.0/
 ```
 To generate sample infiles for MCCL
 ```
