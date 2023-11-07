@@ -1,14 +1,13 @@
 ## Getting the MCCL application
 ### Download the application from GitHub:
 
-* Download latest version for your operating system from [Releases](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/)
-* Once the zip file has been downloaded, extract or unzip contents. 
+* Download the latest version from [Releases](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/) by right clicking on MC_vxxx_Mac_x64.zip file and selecting "Download Linked File" (replace xxx with the version number).
+* Once the zip file has been downloaded, extract or unzip contents. If the unzip files do not contain a folder named "jsonlab", use the command line option to unzip: open a terminal window, "cd" to the directory the zip is in. Unzip contents to a new folder ("MCCL") by using command "unzip MC_vxxx_Mac_x64.zip -d ./MC_vxxx_Mac_x64" (replace xxx with the version number). 
 * The downloaded files include:
     * mc - the MCCL executable
     * *.m - MATLAB scripts to enable viewing the results using MATLAB
     * Vts.dll - the VTS library and other libraries necessary to executing MCCL
     * "jasonlab" folder
-* If the unzip files do not contain a folder named "jsonlab", use the command line option: open a terminal window, "cd" to the directory the zip is in. Unzip contents to a new folder ("MCCL") by using command "unzip MC_vxxx_Mac_x64.zip -d ./MC_vxxx_Mac_x64" (replace xxx with the version number). 
 
 ### Running a sample input file on OSX:
 * Download and install dotnet runtime 6.0 - instructions [here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0).
@@ -22,12 +21,13 @@
 * Output will be in folder named by infile "OutputName"
 * To view plots of results using Matlab, see next section
 
-### Viewing the results using MATLAB
+### Viewing the results using MATLAB or GNU Octave
 For linux, Mac and Windows:
 * Requirements: MATLAB R2011b and higher
 * After running a sample infile, a folder will be created in the current directory. For the infile described above, "infile_one_layer_all_detectors.txt", the folder will be named "one_layer_all_detectors"
-* Bring up MATLAB and edit the script file load_results_script.m. Set "datanames = { ' one_layer_all_detectors' };" (see figure below) and save changes
-* Execute this script by typing "load_results_script" at the MATLAB prompt
+* Bring up MATLAB or Octave and edit the script file load_results_script.m. Set "datanames = { ' one_layer_all_detectors' };" (see figure below) and save changes
+* For Octave users, if the infile in the datanames folder is not found make sure that "outdir" is set to the absolute location of that folder (not relative)
+* Execute this script by typing "load_results_script" at the MATLAB or Octave prompt
 * Plots of the all detector results specified in the infile will come to the screen
 
 ![Load Results Script](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Getting-Started-MCCL_editingloadresultsscript.PNG)
