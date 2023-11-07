@@ -17,9 +17,11 @@
 * To generate sample infiles type "./mc geninfiles". The sample input files are named infile_*, where * indicates the source, tissue and detector definitions designated within the file. Note that the default source definition is a point source perpendicular to the tissue surface and when the infile has this source definition, it is not part of the name. For example, the infile "infile_one_layer_all_detectors.txt" designates a point source, one layer tissue and all detectors currently available.
 * If you get "**mc cannot be opened because the developer cannot be verified**" error, open "Security and Privacy" setting of your Mac and allow the application. 
 * To run sample infile "./mc infile=infile_one_layer_all_detectors.txt"
-* Output to the screen will be similar to that shown in figure above will be displayed
+* Output to the screen will be similar to that shown in figure below will be displayed
 * Output will be in folder named by infile "OutputName"
 * To view plots of results using Matlab, see next section
+
+![MCCL Execution](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/Getting-Started-MCCL_MCCLexecution_linux.png)
 
 ### Viewing the results using MATLAB or GNU Octave
 For linux, Mac and Windows:
