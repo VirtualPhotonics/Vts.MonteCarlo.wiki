@@ -28,6 +28,10 @@
 * [WPF Application](/VirtualPhotonics/Vts.Gui.Wpf/wiki)
 * [VTS](/VirtualPhotonics/VTS/wiki)
 
+### Discussions
+* [MCCL Discussion](https://github.com/VirtualPhotonics/Vts.MonteCarlo/discussions)
+* [General Discussion](https://github.com/orgs/VirtualPhotonics/discussions)
+
 ### Additional Resources
   * [Coding Conventions](/VirtualPhotonics/Vts.MonteCarlo/wiki/Coding-Conventions)
   * [XML Comments](/VirtualPhotonics/Vts.MonteCarlo/wiki/Visual-Studio-XML-Comment-Tags)
