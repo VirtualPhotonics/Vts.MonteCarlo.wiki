@@ -15,7 +15,7 @@ sudo dpkg -i packages-microsoft-prod.deb
 rm packages-microsoft-prod.deb
 sudo apt-get update && \
   sudo apt-get install -y dotnet-sdk-6.0
-sudo dpkg -i packages-microsoft-prod.deb && sudo apt-get update && \
+sudo dpkg -i packages-microsoft-prod.deb && \ sudo apt-get update && \
   sudo apt-get install -y aspnetcore-runtime-6.0
 ```
 * An installation of powershell, on Ubuntu 22.04 the commands are:
