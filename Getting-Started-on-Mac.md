@@ -17,7 +17,7 @@ brew install git
 * An installation of dotnet core 6.0 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet/6.0)
 * An installation of powershell, on OSX the commands are:
 ```
-brew cask install powershell
+brew install powershell
 pwsh
 ```
 More instructions to install powershell can be found [here](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-core-on-macos?view=powershell-6)
