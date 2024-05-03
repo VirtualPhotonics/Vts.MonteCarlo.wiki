@@ -10,7 +10,7 @@
 * Source, Tissue, Detector Options
   * [Source Definitions](/VirtualPhotonics/Vts.MonteCarlo/wiki/documents/2021_01_27_LightSources-V7.pdf)
   * [Source, Tissue, Detector Parameters](/VirtualPhotonics/Vts.MonteCarlo/wiki/documents/source_tissue_detector_parms.pdf)
-  * [Differential MC Equations](/VirtualPhotonics/Vts.MonteCarlo/wiki/documents/differential_monte_carlo_equations.pdf){:target="_blank" rel="noopener"}
+  * [Differential MC Equations](/VirtualPhotonics/Vts.MonteCarlo/wiki/documents/differential_monte_carlo_equations.pdf)
 * [Post Processor](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Post-Processor)
 * [Inverse Solutions](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Inverse-Solutions)
 * [Parallel Processing](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Parallel-Processing)
