@@ -1,7 +1,7 @@
 ## Getting the MCCL application
 ### Download the application from GitHub:
 
-* Download the latest version from [Releases](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/) by right clicking on MC_vxxx_Mac_x64.zip file and selecting "Download Linked File" (replace xxx with the version number). (Do not "double click" to download)
+* Download the latest version from [Releases](https://github.com/VirtualPhotonics/Vts.MonteCarlo/releases/) by right clicking on MC_vxxx_Mac_x64.zip file and selecting "Download Linked File" or "Download Linked File As" (replace xxx with the version number). (Do not "double click" to download)
 * Once the zip file has been downloaded, extract or unzip contents. If the unzip files do not contain a folder named "jsonlab", use the command line option to unzip: open a terminal window, "cd" to the directory the zip is in. Unzip contents to a new folder ("MCCL") by using command "unzip MC_vxxx_Mac_x64.zip -d ./MC_vxxx_Mac_x64" (replace xxx with the version number). 
 * The downloaded files include:
     * mc - the MCCL executable
