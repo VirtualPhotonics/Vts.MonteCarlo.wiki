@@ -1,4 +1,4 @@
-## Instructions:
+## Usage Notes:
 We currently have code in the MATLAB interop to run inverse problem solutions using perturbation and differential Monte Carlo (pMC/dMC).  However, this interop code will not work on Linux or Mac.  This prompted us to write code that could perform these inversions using MATLAB/Octave and bash/powershell shell script files.  Included in the Linux, Mac and Windows MCCL download zip are the files that show examples of inversions using R(rho) and R(rho,wavelength) measurements:
 * mc_inverse.m (mc_inverse_Win.m for Windows) - this MATLAB/Octave file includes example scripts to:
   * Example 1: replicate the MATLAB interop inversion code in vts_mc_demo.m Example 7 without the use of the interop code
