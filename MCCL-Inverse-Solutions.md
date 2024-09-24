@@ -1,7 +1,7 @@
 ## Usage Notes:
 We currently have code in the MATLAB interop to run inverse problem solutions using perturbation and differential Monte Carlo (pMC/dMC).  However, this interop code will not work on Linux or Mac.  This prompted us to write code that could perform these inversions using MATLAB/Octave and bash/powershell shell script files.  Included in the Linux, Mac and Windows MCCL download zip are the files that show examples of inversions using R(rho) and R(rho,wavelength) measurements:
 * mc_inverse.m (mc_inverse_Win.m for Windows) - this MATLAB/Octave file includes example scripts to:
-  * Example 1: replicate the MATLAB interop inversion code in vts_mc_demo.m Example 7 without the use of the interop code
+  * Example 1: replicate the MATLAB interop inversion code in vts_mc_demo.m Example 7 without the use of the MATLAB interop code
   * Example 2: R(rho,wavelength) inversion to determine chromophore concentrations
   * Example 3: R(rho,wavelength) inversion to determine chromophore concentrations and scatterer coefficients
 * get_optical_properties.m - this script calls
@@ -16,3 +16,11 @@ We currently have code in the MATLAB interop to run inverse problem solutions us
 * sub_ops.sh (for Linux and Mac) - this is a bash shell script that fills in the infile used by the Monte Carlo simulation.  Windows adds line endings that are not compatible with Linux.  To correct this, please run "dos2unix sub_ops.sh" before running mc_inverse.m.
 * replace_string.ps1 (for Windows) - this is a powershell script that fills in the infile used by the Monte Carlo simulation.
 If you get an error "replace_string.ps1 cannot be loaded because running scripts is disabled on this system" or "ps1 is not digitally signed", open Windows PowerShell as admin, change directory to MATLAB interop folder, and run these two commands; "Set-ExecutionPolicy -ExecutionPolicy RemoteSigned" and "Unblock-File -Path replace_string.ps1"
+
+## Sample Output
+
+  <img src = "/VirtualPhotonics/Vts.MonteCarlo/wiki/images/MCCL-Inverse-Solutions-Example1.png" width="360" height="270">
+
+  <img src = "/VirtualPhotonics/Vts.MonteCarlo/wiki/images/MCCL-Inverse-Solutions-Example2.png" width="360" height="270">
+
+  <img src = "/VirtualPhotonics/Vts.MonteCarlo/wiki/images/MCCL-Inverse-Solutions-Example3.png" width="360" height="270">
