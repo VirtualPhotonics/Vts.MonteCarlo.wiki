@@ -17,7 +17,7 @@ We currently have code in the MATLAB interop to run inverse problem solutions us
 * replace_string.ps1 (for Windows) - this is a powershell script that fills in the infile used by the Monte Carlo simulation.
 If you get an error "replace_string.ps1 cannot be loaded because running scripts is disabled on this system" or "ps1 is not digitally signed", open Windows PowerShell as admin, change directory to MATLAB interop folder, and run these two commands; "Set-ExecutionPolicy -ExecutionPolicy RemoteSigned" and "Unblock-File -Path replace_string.ps1"
 
-## Sample Output
+## Sample Output:
 
   <img src = "/VirtualPhotonics/Vts.MonteCarlo/wiki/images/MCCL-Inverse-Solutions-Example1.png" width="360" height="270">
 
