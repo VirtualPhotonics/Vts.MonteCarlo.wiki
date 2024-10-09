@@ -11,8 +11,8 @@
 ### Running a sample input file on Linux:
 * Requirements: dotnet runtime 8.0 - instructions [here](https://dotnet.microsoft.com/download/dotnet/8.0)
 * Make a folder to put the download zip file "mkdir foldername"
-* Download zip file and move to folder "mv MC_vx.x.xBeta.zip foldername"
-* Set current directory to folder "cd foldername" and unzip files "unzip MC_vx.x.xBeta.zip"
+* Download zip file and move to folder "mv MC_vx.x.x.zip foldername"
+* Set current directory to folder "cd foldername" and unzip files "unzip MC_vx.x.x.zip"
 * The file permissions get reset when zip is made, so to set them for all files type "chmod 644 *"
 * Make the MCCL an executable file "chmod 755 mc"
 * To generate sample infiles type "./mc geninfiles".  The sample input files are named infile_*, where * indicates the source, tissue and detector definitions designated within the file. Note that the default source definition is a point source perpendicular to the tissue surface and when the infile has this source definition, it is not part of the name. For example, the infile "infile_one_layer_all_detectors.txt" designates a point source, one layer tissue and all detectors currently available.
