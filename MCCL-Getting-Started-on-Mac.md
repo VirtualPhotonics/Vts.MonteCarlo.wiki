@@ -10,7 +10,7 @@
     * "jasonlab" folder
 
 ### Running a sample input file on OSX:
-* Download and install dotnet runtime 6.0 - instructions [here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0).
+* Download and install dotnet runtime 8.0 - instructions [here](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).
 * Change directory to unzipped folder ("cd MC_vxxx_Mac_x64")
 * The file permissions get reset when zip is made, so to set them for all files type "chmod 644 *"
 * Make the MCCL an executable file "chmod 755 mc"
