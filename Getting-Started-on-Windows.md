@@ -3,10 +3,10 @@ These instructions describe how to clone the source code on windows and build it
 ## Prerequisites
 * We assume you have Git installed locally (https://git-scm.com/) or any application like SourceTree (https://www.sourcetreeapp.com) for visualizing Git repositories.
 * Create a GitHub account if you would like to contribute to the project, click Sign up at the top of this page.
-* The solution **Vts.MonteCarlo.sln** contains multiple .NET 6.0 projects so you will need Visual Studio 2022 or Visual Studio Code and all the latest updates and service packs. If .NET 6.0 is still not recognized install the [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
-* The solution requires the .NET Runtime 6.0 if you do not have a version of Visual Studio including this runtime or to build without Visual Studio, download the following:
-  * [.NET Runtime 6.0](https://dotnet.microsoft.com/download/dotnet/6.0)
-  * [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
+* The solution **Vts.MonteCarlo.sln** contains multiple .NET 8.0 projects so you will need Visual Studio 2022 or Visual Studio Code and all the latest updates and service packs. If .NET 8.0 is still not recognized install the [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
+* The solution requires the .NET Runtime 8.0 if you do not have a version of Visual Studio including this runtime or to build without Visual Studio, download the following:
+  * [.NET Runtime 8.0](https://dotnet.microsoft.com/download/dotnet/8.0)
+  * [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
 
 ## Additional Resources
 Proud to use:<br/>
@@ -60,7 +60,7 @@ dotnet test .\Vts.MonteCarlo.PostProcessor.Test\Vts.MonteCarlo.PostProcessor.App
 ```
 The MCCL command-line application can be accessed here:
 
-`..\Vts.MonteCarlo\Vts.MonteCarlo.CommandLineApplication\bin\Release\net6.0`
+`..\Vts.MonteCarlo\Vts.MonteCarlo.CommandLineApplication\bin\Release\net8.0`
 
 and can be executed using:
 
