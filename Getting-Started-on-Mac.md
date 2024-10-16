@@ -14,7 +14,7 @@ brew doctor
 brew install git
 ```
 
-* An installation of dotnet core 6.0 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet/6.0)
+* An installation of dotnet core 8.0 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet/8.0)
 * An installation of powershell, on OSX the commands are:
 ```
 brew install powershell
@@ -35,10 +35,10 @@ This will create a directory named "VTS-master" in "Downloads" folder (Exact loc
 cd Downloads/VTS-master
 ls
 pwsh
-./BuildTestReleaseMCCL.ps1 x.xx.x
+./BuildTestReleaseMCCL.ps1 x.x.x
 exit
 ```
-The x.xx.x is any version number. Use correct version number. The BuildTestReleaseMCCL.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
+The x.x.x is any version number. Use correct version number. The BuildTestReleaseMCCL.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
 
 * Using command line: The Monte Carlo command-line (MCCL) application and the post processor application are .NET Core and can also be built using dotnet build:
 ```
@@ -66,7 +66,7 @@ dotnet test Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Appli
 
 ## To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
-cd Vts.MonteCarlo.CommandLineApplication/bin/Debug/net6.0
+cd Vts.MonteCarlo.CommandLineApplication/bin/Debug/net8.0
 ```
 To generate sample infiles for MCCL
 ```
