@@ -8,15 +8,15 @@ sudo apt-get install git
 git config --global user.name "yournamehere"
 git config --global user.email "youremailaddresshere"
 ```
-* An installation of dotnet 6.0 runtime, on Ubuntu 22.04 the commands are:
+* An installation of dotnet 8.0 runtime, on Ubuntu 22.04 the commands are:
 ```
 wget https://packages.microsoft.com/config/ubuntu/22.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 sudo dpkg -i packages-microsoft-prod.deb
 sudo apt-get update && \
-  sudo apt-get install -y dotnet-sdk-6.0
+  sudo apt-get install -y dotnet-sdk-8.0
 sudo dpkg -i packages-microsoft-prod.deb && \ 
   sudo apt-get update && \
-  sudo apt-get install -y aspnetcore-runtime-6.0
+  sudo apt-get install -y aspnetcore-runtime-8.0
 rm packages-microsoft-prod.deb
 ```
 * An installation of powershell, on Ubuntu 22.04 the commands are:
@@ -45,10 +45,10 @@ This will create a directory "Vts.MonteCarlo" in your current directory.
 ```
 cd Vts.MonteCarlo
 pwsh
-./BuildTestReleaseMCCL.ps1 4.10.0
+./BuildTestReleaseMCCL.ps1 x.x.x
 exit
 ```
-The 4.10.0 is any version number you'd like to specify. The BuildTestReleaseMCCL.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
+The x.x.x is any version number you'd like to specify. The BuildTestReleaseMCCL.ps1 script builds the software, creates three MCCL zip files for linux, Mac and Windows, and runs unit tests, some with MATLAB.  If you don't have MATLAB installed, please ignore those error messages.
 
 * Using command line: The Monte Carlo command-line (MCCL) application and the post processor application are .NET Core and can also be built using dotnet build:
 ```
@@ -76,7 +76,7 @@ dotnet test Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Appli
 
 ## To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
-cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/net6.0/
+cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/net8.0/
 ```
 To generate sample infiles for MCCL
 ```
