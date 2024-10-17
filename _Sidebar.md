@@ -25,8 +25,8 @@
   * [Windows](/VirtualPhotonics/Vts.MonteCarlo/wiki/Getting-Started-on-Windows)
 
 ### Other VP Software
-* [VTS MATLAB](/VirtualPhotonics/VTS/wiki/VTS-MATLAB)
-* [WPF Application](/VirtualPhotonics/Vts.Gui.Wpf/wiki)
+* [VTS MATLAB Interoperability](https://github.com/VirtualPhotonics/VTS/wiki/VTS-MATLAB)
+* [VTS GUI Application](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki)
 * [VTS](/VirtualPhotonics/VTS/wiki)
 
 ### Discussions
