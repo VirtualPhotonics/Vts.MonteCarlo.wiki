@@ -1,4 +1,4 @@
-# **Monte Carlo Command Line Application**
+# **Monte Carlo Command Line (MCCL) Application**
 
 ![MC](/VirtualPhotonics/Vts.MonteCarlo/wiki/images/splash_art.png)
 
