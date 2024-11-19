@@ -1,6 +1,42 @@
 These instructions describe how to clone the source code on linux and build it
 
+
 ## Prerequisites
+### Ubuntu 24.04
+* An installation of git.  To install on Ubuntu 24.04, bring up a terminal window and type:
+```
+sudo apt update
+sudo apt install git
+git config --global user.name "yournamehere"
+git config --global user.email "youremailaddresshere"
+```
+* An installation of dotnet 8.0 runtime, on Ubuntu 24.04 the commands are:
+```
+wget https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
+sudo dpkg -i packages-microsoft-prod.deb
+sudo apt update && \
+  sudo apt install -y dotnet-sdk-8.0
+sudo dpkg -i packages-microsoft-prod.deb && \ 
+  sudo apt update && \
+  sudo apt install -y aspnetcore-runtime-8.0
+rm packages-microsoft-prod.deb
+```
+* An installation of powershell, on Ubuntu 24.04 the commands are:
+```
+# Update the list of packages
+sudo apt update
+wget -q https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb
+# Install the Microsoft repository configuration package
+sudo dpkg -i packages-microsoft-prod.deb
+# Update the list of products
+sudo apt update
+# Install PowerShell
+sudo apt install -y powershell
+# Start powerShell
+pwsh
+```
+
+### Ubuntu 22.04
 * An installation of git.  To install on Ubuntu 22.04, bring up a terminal window and type:
 ```
 sudo apt-get update
