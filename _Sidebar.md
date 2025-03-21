@@ -9,6 +9,7 @@
 * [Capabilities & Implementation](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Capabilities-And-Implementation)
 * Source, Tissue, Detector Options
   * [Source Definitions (pdf)](/VirtualPhotonics/Vts.MonteCarlo/wiki/documents/2021_01_27_LightSources-V7.pdf)
+  * [Sampling Source Radiation (pdf)](/VirtualPhotonics/Vts.MonteCarlo/wiki/documents/Sampling_Isotropic_Lambertian_Mar20_2025.pdf)
   * [Source, Tissue, Detector Parameters (pdf)](/VirtualPhotonics/Vts.MonteCarlo/wiki/documents/source_tissue_detector_parms.pdf)
   * [Differential MC Equations (pdf)](/VirtualPhotonics/Vts.MonteCarlo/wiki/documents/differential_monte_carlo_equations.pdf)
 * [Post Processor](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Post-Processor)
