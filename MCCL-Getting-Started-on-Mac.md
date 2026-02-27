@@ -10,7 +10,7 @@
     * "jasonlab" folder
 
 ### Running a sample input file on OSX:
-* Download and install dotnet runtime 8.0 - instructions [here](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).
+* Download and install dotnet runtime 10.0 - instructions [here](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
 * Change directory to unzipped folder ("cd MC_vxxx_Mac_x64")
 * The file permissions get reset when zip is made, so to set them for all files type "chmod 644 *"
 * Make the MCCL an executable file "chmod 755 mc"
@@ -25,7 +25,7 @@
 
 ### Viewing the results using MATLAB or GNU Octave
 For linux, Mac and Windows:
-* Requirements: MATLAB R2011b and higher
+* Requirements: MATLAB R2024b and higher
 * After running a sample infile, a folder will be created in the current directory. For the infile described above, "infile_one_layer_all_detectors.txt", the folder will be named "one_layer_all_detectors"
 * Bring up MATLAB or Octave and edit the script file load_results_script.m. Set "datanames = { ' one_layer_all_detectors' };" (see figure below) and save changes
 * For Octave users, if the infile in the datanames folder is not found make sure that "outdir" is set to the absolute location of that folder (not relative)
