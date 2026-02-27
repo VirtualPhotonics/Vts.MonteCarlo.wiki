@@ -9,7 +9,7 @@
     * Vts.dll - the VTS library and other libraries necessary to executing MCCL
 
 ### Running a sample input file on windows:
-* Requirements: .NET 8.0 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+* Requirements: .NET 10.0 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 * Open a command window and set the current directory to the folder of the unzipped files
 * Type: "mc.exe geninfiles" will generate several sample infiles. The sample input files are named infile_*, where * indicates the source, tissue and detector definitions designated within the file. Note that the default source definition is a point source perpendicular to the tissue surface and when the infile has this source definition, it is not part of the name. For example, the infile "infile_one_layer_all_detectors.txt" designates a point source, one layer tissue and all detectors currently available.
 * Type: "mc.exe infile=infile_one_layer_all_detectors.txt"
@@ -20,7 +20,7 @@
 
 ### Viewing the results using MATLAB
 For Linux, Mac and Windows:
-* Requirements: MATLAB R2011b and higher
+* Requirements: MATLAB R2024b and higher
 * After running a sample infile, a folder will be created in the current directory. For the infile described above, "infile_one_layer_all_detectors.txt", the folder will be named "one_layer_all_detectors"
 * Bring up MATLAB and edit the script file load_results_script.m. Set "datanames = { ' one_layer_all_detectors' };" (see figure below) and save changes
 * Execute this script by typing "load_results_script" at the MATLAB prompt
