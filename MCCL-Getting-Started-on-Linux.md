@@ -9,7 +9,7 @@
     * Vts.dll - the VTS library and other libraries necessary to executing MCCL
 
 ### Running a sample input file on Linux:
-* Requirements: dotnet runtime 8.0 - instructions [here](https://dotnet.microsoft.com/download/dotnet/8.0)
+* Requirements: dotnet runtime 10.0 - instructions [here](https://dotnet.microsoft.com/download/dotnet/10.0)
 * Make a folder to put the download zip file "mkdir foldername"
 * Download zip file and move to folder "mv MC_vx.x.x.zip foldername"
 * Set current directory to folder "cd foldername" and unzip files "unzip MC_vx.x.x.zip"
@@ -25,7 +25,7 @@
 
 ### Viewing the results using MATLAB or GNU Octave
 For linux, Mac and Windows:
-* Requirements: MATLAB R2011b and higher
+* Requirements: MATLAB R2024b and higher
 * After running a sample infile, a folder will be created in the current directory. For the infile described above, "infile_one_layer_all_detectors.txt", the folder will be named "one_layer_all_detectors"
 * Bring up MATLAB or Octave and edit the script file load_results_script.m. Set "datanames = { ' one_layer_all_detectors' };" (see figure below) and save changes
 * For Octave users, if the infile in the datanames folder is not found make sure that "outdir" is set to the absolute location of that folder (not relative)
