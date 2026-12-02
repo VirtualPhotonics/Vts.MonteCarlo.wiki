@@ -19,7 +19,7 @@ mc cpucount=8 infile=myinfile.txt
 | 1e7 | 11850  | 9084  | 7871 | 6547 | 5171 |
 4. One of our users found two commands that have improved the performance of parallel processing. They have to do with how the garbage collection is performed.  By entering them in your current terminal, they set environment variables prior to the MCCL run:
   
-    a. set DOTNET_gcServer='1': This switches from the default workstation GC to server GC.  Using Workstation GC, all threads share one heap, and a single thread does each collection while the other 8 simulation threads wait. Using Server GC, each logical core (16 on your machine) gets its own heap and its own GC thread, so collections run in parallel and finish much faster. Trade-off: it uses more memory. 
+    a. set DOTNET_gcServer='1': This switches from the default workstation GC to server GC.  Using Workstation GC, all threads share one heap, and a single thread does each collection while the other 8 simulation threads wait. Using Server GC, each logical core gets its own heap and its own GC thread, so collections run in parallel and finish much faster. Trade-off: it uses more memory. 
 
     b. set DOTNET_GCgen0size='0x10000000': This sets how much gen0, the area which holds objects to be cleaned by the garbage collector, can hold before a collection is triggered. 0x10000000 is hexadecimal for 256 MB. A bigger gen0 therefore means fewer collections that each cost about the same. Trade-off: under server GC this budget is roughly per heap, so memory use grows. If memory gets tight, try a smaller value such as 0x4000000 (64 MB).
 
