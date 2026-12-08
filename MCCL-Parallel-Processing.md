@@ -12,7 +12,7 @@ mc cpucount=8 infile=myinfile.txt
 ## Technical Information
 1. To ensure that the random number generator used on the different CPUs generates streams that are uncorrelated, we employ the Dynamic Creator Mersenne Twister (https://github.com/MersenneTwister-Lab/dcmt).  This Dynamic Creator Mersenne Twister (dcmt) finds sub-streams within the original Mersenne Twister (MT) that do not overlap and are long enough to encompass all random numbers needed in a simulation.
 2. The dcmt code was written in C and we ported it to C#.  The details of the code can be seen by cloning a copy of our source code.  Comments were added that describe the code when known.
-3. We ran timing studies on the University of California, Irvine High Performance Cluster (https://rcic.uci.edu/hpc3/hpc3.html) on 261201.  The sample infile=infile_one_layer_ROfRho_FluenceOfRhoAndZ.txt was used in all of the simulations.  The number of photons launched N was set to 1e7 and cpucount was set to 1, 2, 4, 8 and 16 (32 was tried however it took a long time before 32 were available).  We obtained the following timing results in seconds:
+3. We ran timing studies on the University of California, Irvine High Performance Cluster (https://rcic.uci.edu/hpc3/hpc3.html) using MCCL version 9 on 261201.  The sample infile=infile_one_layer_ROfRho_FluenceOfRhoAndZ.txt was used in all of the simulations.  The number of photons launched N was set to 1e7 and cpucount was set to 1, 2, 4, 8 and 16 (32 was tried however it took a long time before 32 were available).  We obtained the following timing results in seconds:
 
 | N | cpucount=1 | cpucount=2 | cpucount=4 | cpucount=8 | cpucount=16
 ---:|       ---: |       ---: |       ---: |       ---: | ---: |
